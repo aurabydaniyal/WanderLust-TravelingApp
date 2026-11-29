@@ -1,0 +1,72 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated & build files
+/build/
+*/build/
+**/build/
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+.gradle/
+build/
+
+# Local configuration & SDK paths
+local.properties
+/local.properties
+
+# Environment & Secret files (never commit!)
+.env
+.env.*
+!.env.example
+*.env
+secrets.properties
+key.properties
+*.jks
+*.keystore
+
+# Firebase configuration (contains API keys, app IDs & project IDs - keep local only)
+google-services.json
+**/google-services.json
+firebase-debug.log
+firebase-debug.*.log
+.firebase/
+
+# IntelliJ / Android Studio files
+*.iml
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/deviceManager.xml
+/.idea/shelf/
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries
+.idea/httpRequests/
+
+# External native build & captures
+.externalNativeBuild/
+.cxx/
+/captures/
+
+# OS & Log files
+.DS_Store
+Thumbs.db
+*.log
+*.hprof

@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">WanderLust Travel</string>
+    <string name="app_title">WanderLust Travel</string>
+    <string name="login_subtitle">Explore the World &amp; Book Your Dream Tour</string>
+    <string name="username_hint">Full Name / Username</string>
+    <string name="login_identifier_hint">Email Address or Admin Username</string>
+    <string name="email_hint">Passport / Email Address</string>
+    <string name="password_hint">Security Password</string>
+    <string name="remember_me">Remember my login credentials</string>
+    <string name="login">EXPLORE &amp; LOGIN</string>
+    <string name="register">JOIN WANDERLUST</string>
+    <string name="reset">RESET FORM</string>
+    <string name="logout">LOGOUT</string>
+    <string name="signup_prompt">Don\'t have an account? Join WanderLust</string>
+    <string name="login_prompt">Already a member? Sign In</string>
+    <string name="agree_terms">I agree to Travel Terms &amp; Conditions</string>
+    <string name="security_policy_link">Travel Protection &amp; Privacy Policy (Implicit Intent)</string>
+    <string name="receive_newsletter">Receive Exclusive Tour Discounts</string>
+    <string name="keep_logged_in">Keep me logged in for quick booking</string>
+    <string name="personal">Leisure Tour</string>
+    <string name="corporate">Business Travel</string>
+    <string name="icon_desc">WanderLust Travel Logo</string>
+    <string name="choose_country">Select Origin / Passport Country</string>
+    <string name="upload_photo_prompt">Attach Passport / Profile Photo</string>
+    <string name="upload_subtext">Tap to attach photo (Implicit Intent Gallery)</string>
+    <string name="welcome_user">Welcome, %1$s!</string>
+    <string name="dashboard_subtitle">Discover Top World Tour Packages</string>
+    <string name="featured_products_header">Featured Tour Destinations</string>
+    <string name="system_info">View Destination Map</string>
+    <string name="book_now">Book Tour Now</string>
+    <string name="view_details">Explore Package</string>
+    <string name="included_features_title">✨ Included Tour Package Features:</string>
+    <string name="included_features_list">• Round-trip Flight Tickets Included\n• 5-Star Luxury Hotel Stay\n• Daily Gourmet Meals &amp; Guided Sightseeing\n• 24/7 Travel Assistance &amp; Insurance</string>
+    <string name="nav_all_tours">🌍 All Tours</string>
+    <string name="nav_europe">🏛️ Europe</string>
+    <string name="nav_namerica">🗽 N. America</string>
+    <string name="nav_asia">🏯 Asia</string>
+    <string name="contact_title">24/7 Travel Support</string>
+    <string name="contact_subtitle">Contact WanderLust Travel Agents</string>
+    <string name="contact_hint">Type your travel query or tour booking request…</string>
+    <string name="submit_inquiry">Submit Travel Inquiry</string>
+    <string name="call_agent">📞 Call Agent</string>
+    <string name="email_agent">✉️ Email Agent</string>
+    <string name="contact_support_pill">💬 Support</string>
+
+    <!-- Profile Strings -->
+    <string name="user_profile_title">User Profile</string>
+    <string name="user_profile_subtitle">Manage your account, tickets &amp; security</string>
+    <string name="change_password">Change Password</string>
+    <string name="current_password">Current Password</string>
+    <string name="new_password">New Password</string>
+    <string name="confirm_new_password">Confirm New Password</string>
+    <string name="update_password">Update Password</string>
+    <string name="delete_account">Delete Account</string>
+    <string name="profile_name_format">Name: %1$s</string>
+    <string name="profile_email_format">Email: %1$s</string>
+    <string name="profile_country_format">🌍 Origin: %1$s</string>
+    <string name="profile_account_format">💼 Account: %1$s</string>
+    <string name="my_booked_tickets">My Booked Tickets &amp; Reservations</string>
+    <string name="ticket_pay_at_sight_msg">Use this ticket number to pay at sight and collect your physical ticket. Your seat is reserved — please wait for booking confirmation.</string>
+    <string name="no_bookings_yet">No active reservations yet. Explore a tour package and reserve your seats!</string>
+
+    <!-- Admin Panel Strings -->
+    <string name="admin_panel_title">Admin Control Center</string>
+    <string name="admin_panel_subtitle">Full CRUD Control • Places, Students &amp; Bookings</string>
+    <string name="admin_tab_places">Places</string>
+    <string name="admin_tab_users">Users</string>
+    <string name="admin_tab_bookings">Bookings</string>
+    <string name="add_new_place">Add Place</string>
+    <string name="add_new_user">Add Student</string>
+    <string name="sync_firebase">Sync SQLite to Firebase</string>
+</resources>

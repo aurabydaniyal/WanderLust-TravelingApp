@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer subtle specular glow -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="#7538BDF8"
+                android:centerColor="#35FFFFFF"
+                android:endColor="#5510B981"
+                android:type="linear" />
+            <corners android:radius="28dp" />
+        </shape>
+    </item>
+    <!-- Inner frosted liquid glass surface -->
+    <item
+        android:bottom="1.5dp"
+        android:left="1.5dp"
+        android:right="1.5dp"
+        android:top="1.5dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="#731E293B"
+                android:centerColor="#5C0F172A"
+                android:endColor="#660B1120"
+                android:type="linear" />
+            <corners android:radius="26.5dp" />
+        </shape>
+    </item>
+</layer-list>

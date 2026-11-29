@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    android:background="@drawable/bg_glass_card"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <!-- Destination Image -->
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/ivProductImage"
+        android:layout_width="match_parent"
+        android:layout_height="108dp"
+        android:layout_marginBottom="8dp"
+        android:contentDescription="@string/icon_desc"
+        android:scaleType="centerCrop"
+        android:src="@drawable/tour_lake_como"
+        app:shapeAppearanceOverlay="@style/RoundedCardStyle"
+        app:strokeColor="#8038BDF8"
+        app:strokeWidth="1dp" />
+
+    <!-- Destination Title -->
+    <TextView
+        android:id="@+id/tvProductTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:fontFamily="sans-serif-medium"
+        android:maxLines="1"
+        android:textColor="@color/accent_blue_light"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        tools:text="Lake Como Villa" />
+
+    <!-- Price -->
+    <TextView
+        android:id="@+id/tvProductPriceRating"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/accent_gold"
+        android:textSize="11sp"
+        tools:text="$1,499 • Italy" />
+
+    <TextView
+        android:id="@+id/tvCardSeatBadge"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/accent_green_light"
+        android:textSize="10sp"
+        tools:text="50 seats left" />
+
+    <!-- Explore Button -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnPrimaryAction"
+        android:layout_width="match_parent"
+        android:layout_height="34dp"
+        android:background="@drawable/bg_button_gradient"
+        android:fontFamily="sans-serif-medium"
+        android:stateListAnimator="@animator/btn_touch_bounce"
+        android:text="@string/view_details"
+        android:textColor="@color/white"
+        android:textSize="10sp"
+        android:textStyle="bold" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnSecondaryInfo"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone" />
+
+</LinearLayout>

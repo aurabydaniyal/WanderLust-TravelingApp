@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_90">#E6FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_50">#80FFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+    <color name="accent_blue">#0EA5E9</color>
+    <color name="accent_blue_light">#38BDF8</color>
+    <color name="accent_cyan">#22D3EE</color>
+    <color name="accent_indigo">#6366F1</color>
+    <color name="accent_green">#10B981</color>
+    <color name="accent_green_light">#34D399</color>
+    <color name="accent_gold">#F59E0B</color>
+    <color name="accent_red">#EF4444</color>
+    <color name="glass_card_bg">#4D0F172A</color>
+    <color name="glass_deep">#CC0B1120</color>
+    <color name="input_bg">#20FFFFFF</color>
+</resources>
